@@ -1,0 +1,30 @@
+# 🚚 Sales & Delivery Performance Analysis Dashboard (Power BI | DAX | Data Visualization)
+
+## 📌 Objective
+To analyze delivery performance, completion rates, and operational efficiency using Power BI dashboards.
+
+## 🛠 Tools Used
+- Power BI
+- DAX
+- Data Modeling
+
+## 📊 Key Analysis Performed
+- Analyzed completion rate across time slots and delivery areas
+- Evaluated delivery time trends
+- Identified peak order periods
+- Compared performance across different locations
+
+## 📈 Key Insights
+- Delivery performance varies significantly across time slots
+- Certain areas show higher completion efficiency
+- Late-night orders tend to have different patterns compared to daytime
+
+## 📸 Dashboard Preview
+![Dashboard](dashboard_overview.png)
+
+## 📁 Files Included
+- `sales_delivery_performance_dashboard.pbix` → Power BI dashboard file
+- `dashboard_overview.png` → Dashboard screenshot
+
+## 🚀 Outcome
+Demonstrates strong data visualization, business analysis, and dashboarding skills using Power BI.
